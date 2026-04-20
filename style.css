@@ -1,0 +1,77 @@
+  
+  /* RESET CSS*/
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* CONFIGURAÇÃO TELAS MAIORES*/
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    header,
+    footer {
+      background-color: #666;
+      color: white;
+      text-align: center;
+      padding: 16px;
+      font-size: 1.2rem;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+    }
+
+    nav {
+      background-color: #7db6d8;
+      width: 180px;
+      padding: 10px;
+      font-size: 1rem;
+      text-align: left;
+    }
+
+    section {
+      background-color: #ddd;
+      flex: 1;
+      padding: 10px;
+      font-size: 1rem;
+      text-align: left;
+    }
+
+    aside {
+      background-color: #ff6633;
+      width: 180px;
+      padding: 10px;
+      font-size: 1rem;
+      text-align: left;
+    }
+
+    /* MUDAMÇA DO LAYOUT */
+
+    @media (max-width: 768px) {
+      main {
+        flex-direction: column;
+      }
+
+      section {
+        order: 1;
+        min-height: 400px;
+      }
+
+      aside {
+        order: 2;
+        width: 100%;
+      }
+
+      nav {
+        order: 3;
+        width: 100%;
+      }
+    }
